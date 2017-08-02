@@ -27,8 +27,14 @@ npm will install all required packages in the folder node_modules
 
 ##### App
 #
+The app will gather all necessary metadata from your BI environment. The app is stored under "bin/QSA - Metadata App.qvf".
     
-1.) 
+1. [Import](http://help.qlik.com/en-US/sense/June2017/Subsystems/ManagementConsole/Content/import-apps.htm) the application into your Qlik Sense QMC 
+2. Open the imported application through the HUB
+3. In order to gather all information from your Qlik Sense Enterprise System you need to create a Dataconnection for the Qlik PostgreSQL Database.
+![npm install](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/8.png)
+4. 
+
 ##### QSA Backend
 ##### Configure Usecases
 
