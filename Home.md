@@ -1,0 +1,26 @@
+## Welcome to the Qlik-Sense-Agent wiki!
+
+At first we like to say **"Thank You"** for using **Qlik Sense Agent(QSA)**. Within this WIKI-documentation you will find a step by step installation guideline to install the QSA in your environment.
+
+In the right panel you can find an overview about the different installation steps.
+
+## Table of content:
+
+* [**1. General Information**](https://github.com/QlikPreSalesDACH/Qlik-Sense-Agent/wiki/X)
+   - How does it work
+   - Deployment
+   - Configure the usecases (Self-Service, Certified Apps)
+
+* [**2. Installation**](https://github.com/QlikPreSalesDACH/Qlik-Sense-Agent/wiki/X)
+   - Requirements
+   - unpack the package
+   - Configuration:
+     - Configuration Qlik Sense App
+     - Configuration QSA
+
+* [**3. Run the solution**](https://github.com/QlikPreSalesDACH/Qlik-Sense-Agent/wiki/X)
+   - How to start it
+   - Running QSA as a service (Windows)
+
+***
+Please keep in mind this is an ongoing process to complete the documentation for QSA. We will keep this documentation Up2date as current as possible.
