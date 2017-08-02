@@ -6,7 +6,7 @@ In the right panel you can find an overview about the different installation ste
 
 ## Table of content:
 
-* [**1. General Information**](https://github.com/QlikPreSalesDACH/Qlik-Sense-Agent/wiki/X)
+* [**1. General Information**](https://github.com/QlikPreSalesDACH/Qlik-Sense-Agent/wiki/General-Information)
    - How does it work
    - Deployment
 
