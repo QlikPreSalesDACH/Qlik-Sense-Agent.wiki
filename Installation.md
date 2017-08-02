@@ -17,7 +17,7 @@
 This sections describes how to install physically all necessary project files from the zip package to your local drive using npm (node package manager).
 
 1. After downloading the project please extract the content of the zip package to a dedicated folder on your harddisk (e.g. C.\node\QSA).
-2. Run command line prompt (cmd) as an administrator and navigate to your dedicated folder
+2. Run command line prompt (cmd) as an administrator and navigate to your dedicated folder.
 3. Run "**npm install**"
 npm will install all required packages in the folder node_modules
 ![npm install](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/6.png)
@@ -29,8 +29,8 @@ npm will install all required packages in the folder node_modules
 #
 The app will gather all necessary metadata from your BI environment. The app is stored under "bin/QSA - Metadata App.qvf".
     
-1. [Import](http://help.qlik.com/en-US/sense/June2017/Subsystems/ManagementConsole/Content/import-apps.htm) the application into your Qlik Sense QMC 
-2. Open the imported application through the HUB
+1. [Import](http://help.qlik.com/en-US/sense/June2017/Subsystems/ManagementConsole/Content/import-apps.htm) the application into your Qlik Sense QMC.
+2. Open the imported application through the Qlik Sense HUB.
 3. In order to gather all information from your Qlik Sense Enterprise System you need to create a Dataconnection for the Qlik PostgreSQL Database.
 ![npm install](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/8.png)
 4. 
