@@ -12,7 +12,7 @@
 
 ### Unpack the package:
 
-##### Installation
+#### Installation
 #
 This sections describes how to install physically all necessary project files from the zip package to your local drive using npm (node package manager).
 
@@ -25,7 +25,7 @@ npm will install all required packages in the folder node_modules
 4. All files are stored now.
 
 
-##### App
+#### App
 #
 The app will gather all necessary metadata from your BI environment. The app is stored under "bin/QSA - Metadata App.qvf".
     
@@ -35,8 +35,8 @@ The app will gather all necessary metadata from your BI environment. The app is 
 ![npm install](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/8.png)
 4. 
 
-##### QSA Backend
-##### Configure Usecases
+#### QSA Backend
+#### Configure Usecases
 
 --------
 
