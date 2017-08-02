@@ -16,4 +16,35 @@ The user’s app is now connected to a qualified app and it’s using central ma
 
 QSA is running on a singler server installation but it can also be deployed in a multi-node environment.
 
+![Deploymenr](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/2.png)
+
+#### Single-node deployment
+* In a single-node deployment all components are installed on the same server.
+  -  Qlik Sense Server
+  -  Governed Metrics Service
+  -  Qlik Sense Agent 
+* To create new applications using a binary load from existing application we need to create a [folder-connection](http://help.qlik.com/en-US/sense/June2017/Subsystems/Hub/Content/DataSource/load-data-from-files.htm) and a securityrule. The securityrule should grant users read permission to the dataconnection.
+* In order to work with GMS you need to set up GMS as documented
+
+#### Multi-node deployment
+* In a multi-node environment we like to create self-service apps on a dedicated infrastrature (SANDBOX). To do so we need have different server configurations:
+
+  - **PROD:**
+         - Qlik Sense Enterprise
+         - Governed Metrics Service
+         - Qlik Sense Agent
+         
+  - **SANDBOX:**
+         - Qlik Sense Enterprise
+         - Governed Metrics Service
+
+* To create new applications using a binary load from existing application we need to create a [folder-connection](http://help.qlik.com/en-US/sense/June2017/Subsystems/Hub/Content/DataSource/load-data-from-files.htm) and a securityrule on the **SANDBOX** maschine. The securityrule should grant users read permission to the dataconnection.
+* In order to work with GMS you need to set up GMS as documented. Both maschines needs use the same GMS configuration(Custom Properties = ManagedMasterItems, GMS App, GMS Source DB). 
+
+-----------
+
+
+
+
+
 
