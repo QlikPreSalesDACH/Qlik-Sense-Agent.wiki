@@ -1,5 +1,3 @@
-## General Information
------------
 ### How does it work:
 
 Qlik Sense Agent (QSA) is a 2-component solution. 
