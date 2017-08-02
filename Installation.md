@@ -33,7 +33,7 @@ The app will gather all necessary metadata from your BI environment. The app is 
 2. Open the imported application through the Qlik Sense HUB.
 3. In order to gather all information from your Qlik Sense Enterprise System you need to create a Dataconnection for the Qlik PostgreSQL Database.
 ![npm install](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/8.png)
-4. 
+4. Test the connection. If it is possible to connect to the database successfully reload the application.
 
 #### QSA Backend
 #### Configure Usecases
