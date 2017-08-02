@@ -10,7 +10,7 @@ In the right panel you can find an overview about the different installation ste
    - How does it work
    - Deployment
 
-* [**2. Installation**](https://github.com/QlikPreSalesDACH/Qlik-Sense-Agent/wiki/X)
+* [**2. Installation**](https://github.com/QlikPreSalesDACH/Qlik-Sense-Agent/wiki/Installation)
    - Requirements
    - unpack the package
    - Configure the usecases (Self-Service, Certified Apps)
@@ -18,7 +18,7 @@ In the right panel you can find an overview about the different installation ste
      - Configuration Qlik Sense App
      - Configuration QSA
 
-* [**3. Run the solution**](https://github.com/QlikPreSalesDACH/Qlik-Sense-Agent/wiki/X)
+* [**3. Run the solution**](https://github.com/QlikPreSalesDACH/Qlik-Sense-Agent/wiki/run-the-solution)
    - How to start it
    - Running QSA as a service (Windows)
 
