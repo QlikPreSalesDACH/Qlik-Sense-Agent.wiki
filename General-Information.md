@@ -8,6 +8,8 @@ Qlik Sense Agent (QSA) is a 2-component solution.
  
 Within the Mashup the user can search for content in the entire environment. Once he has found an application he is interested in he could start into the use-cases for example he can start the self-service dialogue. A new application gets created. All data will be loaded into the new application within a [binary load](http://help.qlik.com/en-US/sense/June2017/Subsystems/Hub/Content/Scripting/ScriptRegularStatements/Binary.htm). At the end Governed Metrics Service will inject measure and dimension definitions.
 
+![Deploymenr](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/5.png)
+
 The user’s app is now connected to a qualified app and it’s using central managed kpi definitions. Now the consumer could easily enrich the data-model with other datasets.
 
 --------
