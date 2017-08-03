@@ -49,6 +49,7 @@ The app will gather all necessary metadata from your BI environment. The app is 
    2. Open the folder called **certs**
    3. Rename the folder **hostname** to the hostname of the destination-server where you want to create the new applications on.
    4. Pick your **client.pem** and your **client_key.pem** from your destination-server (Default path: **C:\ProgramData\Qlik\Sense\Repository\Exported Certificates\ .Local Certificates**) an copy them into the folder you have renamed in step 2.3.
+![result](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/17.png)
 
 3. Now it's time to set the parameters for your environment in the config files
 You need to modify 3 files in the QSAFolder.
