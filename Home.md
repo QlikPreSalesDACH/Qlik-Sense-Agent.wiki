@@ -21,7 +21,8 @@ In the right panel you can find an overview about the different installation ste
 
 * [**3. Run the solution**](https://github.com/QlikPreSalesDACH/Qlik-Sense-Agent/wiki/run-the-solution)
    - How to start it
-   - Running QSA as a service (Windows)
+   - Browse to QSA 
+   - Running QSA as a service / automatically
 
 ***
 Please keep in mind this is an ongoing process to complete the documentation for QSA. We will keep this documentation Up2date as current as possible.
