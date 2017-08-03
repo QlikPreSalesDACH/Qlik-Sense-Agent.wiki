@@ -13,10 +13,10 @@ In the right panel you can find an overview about the different installation ste
 * [**2. Installation**](https://github.com/QlikPreSalesDACH/Qlik-Sense-Agent/wiki/Installation)
    - Requirements
    - unpack the package
-   - Configure the usecases (Self-Service, Certified Apps)
    - Configuration:
      - Configuration Qlik Sense App
      - Configuration QSA
+   - Configure the usecases (Self-Service, Certified Apps)
 
 * [**3. Run the solution**](https://github.com/QlikPreSalesDACH/Qlik-Sense-Agent/wiki/run-the-solution)
    - How to start it
