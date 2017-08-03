@@ -45,10 +45,10 @@ The app will gather all necessary metadata from your BI environment. The app is 
 1. Import **qsalogin.html** into the "content library" named "Default" in QMC on your PROD system.
 ![npm install](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/9.png)
 2. Now we need to import the certificates to ensure that during the Self-Service dialogue a new app gets created on a Qlik Sense System.
-2.1. **Important:** You need to use the certificates from the environment where you like to create the new applications on ***(Single- Node Installation: PROD; Multi- Node Installation: SANDBOX)***
-2.3. Open the folder called **certs**
-2.4. Rename the folder **hostname** to the hostname of the destination-server where you want to create the new applications on.
-2.5. Pick your **client.pem** and your **client_key.pem** from your destination-server (Default path: **C:\ProgramData\Qlik\Sense\Repository\Exported Certificates\ .Local Certificates**) an copy them into the folder you have renamed in step 2.4.
+   1. **Important:** You need to use the certificates from the environment where you like to create the new applications on ***(Single- Node Installation: PROD; Multi- Node Installation: SANDBOX)***
+   2. Open the folder called **certs**
+   3. Rename the folder **hostname** to the hostname of the destination-server where you want to create the new applications on.
+   4. Pick your **client.pem** and your **client_key.pem** from your destination-server (Default path: **C:\ProgramData\Qlik\Sense\Repository\Exported Certificates\ .Local Certificates**) an copy them into the folder you have renamed in step 2.3.
 
 3. Now it's time to set the parameters for your environment in the config files
 You need to modify 3 files in the QSAFolder.
