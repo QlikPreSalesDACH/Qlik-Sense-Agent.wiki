@@ -10,7 +10,7 @@ You can start QSA via Node.js:
 
 Open your Webbrowser.
 
-1. Navigate to the url: **https://<hostname>:<port>/qsa/ui**
+1. Navigate to the url: **https://< hostname >:< port >/qsa/ui**
 2. replace < hostname > with the host of your server
 3. replace < port > with the configured port (default: 8589)
 
