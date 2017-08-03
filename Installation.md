@@ -53,14 +53,27 @@ The app will gather all necessary metadata from your BI environment. The app is 
 3. Now it's time to set the parameters for your environment in the config files
 You need to modify 3 files in the QSAFolder.
  - **/config/config.js:**
- This file sets parameters related to the backend
+ This file sets parameters related to the backend.
 ![config.js](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/10.png)
     - **sandbox.hostname** - enter the hostname of your sandbox-maschine (*if you are running a singel deployment insert the hostname of your PROD maschine*)
     - **sandbox.url** - add the sandbox.hostname into the url (remove "<>")
-    - **sandbox.dataconnection** - 
- - **/app/config.json:**
- - **/app/index.html:**
+    - **sandbox.dataconnection** - insert the name of your binary-app-folder dataconnection (*configuration app point 5*)
+    
 
+ - **/app/config.json:**
+This file sets parameters related to the mashup.
+![config.json](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/12.png)
+   - **general.appid** - ID of the imported QSA - Metadata App.qvf App
+   - **source.host** - hostname of your PROD system
+   - **gms.cpname** - Name of the CustomProperty you are using within Governed Metrics Service. By default this is "ManagedMasterItems". We highly recommend to keep the default name.
+   - **gms.usage** - In case you don't like to work with Governed Metrics Service set the parameter to "false".
+   
+  
+
+ - **/app/index.html:**
+This files requires some ressources from your Qlik Sense System (require.js)
+![index.html](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/13.png)
+Please exchange "<hostname>" with the name of your Qlik Sense PROD System.
 
 #### Configure Usecases
 
