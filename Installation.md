@@ -67,7 +67,6 @@ This file sets parameters related to the mashup.
    - **source.host** - hostname of your PROD system
    - **gms.cpname** - Name of the CustomProperty you are using within Governed Metrics Service. By default this is "ManagedMasterItems". We highly recommend to keep the default name.
    - **gms.usage** - In case you don't like to work with Governed Metrics Service set the parameter to "false".
-   
   
 
  - **/app/index.html:**
@@ -75,8 +74,25 @@ This files requires some ressources from your Qlik Sense System (require.js)
 ![index.html](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/13.png)
 Please exchange "< hostname >" with the name of your Qlik Sense PROD System.
 
+----
+
 #### Configure Usecases
+#
+As you might have noticed some apps within the QSA have a certified ribbon on the left upper corner or some apps have the possibility to run the self-service process and others not.
+![certified ribbon](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/14.png)![self-service](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/15.png)
+This functionality get's managed through Tags in  the QMC of the Qlik Sense PROD system.
+
+1. At first you need to [create 2 new Tags](http://help.qlik.com/en-US/sense/June2017/Subsystems/ManagementConsole/Content/create-tags.htm) within the QMC
+   - Certified
+   - SelfService
+2. Now tag your applications in the apps section of the QMC.
+   - Once your application has a "Certified" Tag in the QMC it will appear within QSA with a "CERTIFIED ribbon"
+   - If an application has the Tag "SelfService" you can start the Self-Service process for this particular application.
+
+! Please keep in mind to reload your application before the Tag impacts the behaviour in QSA. !
+
+In order to run **"Request Access"** you need to embed your own requestion function. To do so go to the file ./app/sense-search-components/build/sense-search.js.
+
+![Request Access](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/16.png)
 
 --------
-
-### Run the solution:
