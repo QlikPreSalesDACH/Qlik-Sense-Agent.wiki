@@ -13,6 +13,7 @@ In the right panel you can find an overview about the different installation ste
 * [**2. Installation**](https://github.com/QlikPreSalesDACH/Qlik-Sense-Agent/wiki/Installation)
    - Requirements
    - unpack the package
+     - Installation
    - Configuration:
      - Configuration Qlik Sense App
      - Configuration QSA
