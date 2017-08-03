@@ -73,7 +73,7 @@ This file sets parameters related to the mashup.
  - **/app/index.html:**
 This files requires some ressources from your Qlik Sense System (require.js)
 ![index.html](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/13.png)
-Please exchange "<hostname>" with the name of your Qlik Sense PROD System.
+Please exchange "< hostname >" with the name of your Qlik Sense PROD System.
 
 #### Configure Usecases
 
