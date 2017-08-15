@@ -63,9 +63,10 @@ You need to modify 3 files in the QSAFolder.
 
  - **/app/config.json:**
 This file sets parameters related to the mashup.
-![config.json](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/12.png)
+![config.json](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/21.png)
    - **general.appid** - ID of the imported QSA - Metadata App.qvf App
    - **source.host** - hostname of your PROD system
+   - **source.url** - url to open your app in Qlik Sense
    - **gms.cpname** - Name of the CustomProperty you are using within Governed Metrics Service. By default this is "ManagedMasterItems". We highly recommend to keep the default name.
    - **gms.usage** - In case you don't like to work with Governed Metrics Service set the parameter to "false".
   
