@@ -28,7 +28,7 @@ npm will install all required packages in the folder node_modules
 
 #### App
 #
-The app will gather all necessary metadata from your BI environment. The app is stored under "bin/QSA - Metadata App.qvf".
+The app will gather all necessary metadata from your BI environment. The app is stored under "bin/QSA - Metadata App NOV 2017.qvf". (Please import the app which matches to your Qlik Sense Version)
     
 1. [Import](http://help.qlik.com/en-US/sense/June2017/Subsystems/ManagementConsole/Content/import-apps.htm) the application into your Qlik Sense QMC.
 2. Open the imported application through the Qlik Sense HUB.
