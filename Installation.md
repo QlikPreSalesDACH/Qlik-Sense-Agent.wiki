@@ -44,8 +44,8 @@ The app will gather all necessary metadata from your BI environment. The app is 
 #
 1. Import **qsalogin.html** into the "content library" named "Default" in QMC on your PROD system.
 ![npm install](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/9.png)
-2. Adda **Host white list** entry to the whitelist of your virtual proxy. It needs to include the your port (eg. localhost:8589).
-![npm install](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/2018-08-15 13_45_24-Window.png)
+2. Add a **Host white list** entry to the whitelist of your virtual proxy. It needs to include the your port (eg. localhost:8589).
+![npm install](https://raw.githubusercontent.com/QlikPreSalesDACH/Qlik-Sense-Agent/master/docs/img/31.png)
 3. Now we need to import the certificates to ensure that during the Self-Service dialogue a new app gets created on a Qlik Sense System.
    1. **Important:** You need to use the certificates from the environment where you like to create the new applications on ***(Single- Node Installation: PROD; Multi- Node Installation: SANDBOX)***
    2. Open the folder called **certs**
